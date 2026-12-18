@@ -74,12 +74,12 @@ FuelMaster is a native Android application built in Java and XML for managing da
 
 | Splash & Login | Home (Owner) | Records |
 | :---: | :---: | :---: |
-| ![Login](screenshots/02_login.png) | ![Home Owner](screenshots/04_home_owner.png) | ![Records](screenshots/05_records_list.png) |
+| ![Login](screenshots/02_login.jpeg) | ![Home Owner](screenshots/04_home_owner.jpeg) | ![Records](screenshots/05_records_list.jpeg) |
 
 | Add / Edit Record | Attendance (Owner) | Notices |
 | :---: | :---: | :---: |
-| ![Add Record](screenshots/06_add_edit_record.png) | ![Attendance](screenshots/08_attendance_owner.png) | ![Notices](screenshots/09_notices_owner.png) |
+| ![Add Record](screenshots/06_add_edit_record.jpeg) | ![Attendance](screenshots/08_attendance_owner.jpeg) | ![Notices](screenshots/09_notices_owner.jpeg) |
 
 | Attendance (Employee) | Profile & Access Codes |
 | :---: | :---: |
-| ![Employee Attendance](screenshots/12_attendance_employee.png) | ![Profile](screenshots/10_profile_owner.png) |
+| ![Employee Attendance](screenshots/12_attendance_employee.jpeg) | ![Profile](screenshots/10_profile_owner.jpeg) |
