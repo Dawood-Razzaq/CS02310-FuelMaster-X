@@ -2,7 +2,10 @@
 
 **Course:** CS02310 — Mobile Application Development  
 **Institution:** The University of Lahore  
-**Developer:** Dawood Razzaq  
+**Developers:**
+- **Dawood Razzaq** (SAP ID: `70147376`)
+- **Huzaifa Mushtaq** (SAP ID: `70147403`)
+- **M. Awais** (SAP ID: `70146288`)
 **Business Context:** Dawood Filling Station, Warburton, Pakistan
 
 FuelMaster is a native Android application built in Java and XML for managing daily fuel sales, live fuel rates, staff attendance, and station announcements with role-based access for **Owner**, **Manager**, and **Employee** accounts.
