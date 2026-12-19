@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">Fuel Master</string>
+    <string name="station_name">Dawood Filling Station</string>
+    <string name="station_location">Warburton, Pakistan</string>
+    <string name="tagline">Smart Station Control</string>
+</resources>
